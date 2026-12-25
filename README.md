@@ -1,16 +1,22 @@
-## Hi there 👋
+<h1 align="center">Valanka</h1>
 
-<!--
-**Valanka564/Valanka564** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <strong>Web Development · Business Automation · Digital Tools</strong>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I build practical web applications and tools that help businesses simplify everyday processes.
+
+## Areas of focus
+
+- Web applications and responsive interfaces
+- Business process automation
+- Data processing and reporting
+- API integrations
+
+## Currently working on
+
+Building a portfolio of practical projects with clear documentation, tested functionality and interactive demos.
